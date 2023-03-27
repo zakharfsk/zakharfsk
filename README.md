@@ -3,7 +3,7 @@
   Hi 👋, I'm Zakhar Fesik<br>
   <img src="https://komarev.com/ghpvc/?username=zakharfsk&style=flat-square&color=blue" alt=""/>
 </h1>
-<h3 align="center">A Junior Python Developer from Ukraine <img src="https://cdn-icons-png.flaticon.com/512/303/303218.png" width="20" height="20" alt="Ukraine icon"></h3>
+<h3 align="center">A Middle Python Developer from Ukraine <img src="https://cdn-icons-png.flaticon.com/512/303/303218.png" width="20" height="20" alt="Ukraine icon"></h3>
 <img align="right" src="https://i.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.webp" alt="Coding gif">
 
 - 🌱 I’m currently learning **Django, Django REST, FastAPI**
